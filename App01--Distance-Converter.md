@@ -29,7 +29,7 @@ The Application should:
 ### Stage 3
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
-![App01 Class Diagram]https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App01ClassDiagram.jpg)
+![App01 Class Diagram](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App01ClassDiagram.jpg)
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
 ## Console Testing: ScreenShots (16 Marks)
