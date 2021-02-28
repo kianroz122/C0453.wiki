@@ -53,6 +53,34 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Metric - Underweight | 45kg 157cm | 18 | 18 | ok |
+| 02 | Metric - Underweight | 68kg 193cm | 18 | 18 | ok |
+| 03 | Metric - Healthy | 45kg 152cm | 19 | 19 | ok |
+| 04 | Metric - Healthy | 90kg 193cm | 24 | 24 | ok |
+| 05 | Metric - Overweight | 59kg 152cm | 25 | 25 | ok |
+| 06 | Metric - Overweight | 97kg 193cm | 26 | 26 | ok |
+| 07 | Metric - Obese | 70kg 152cm | 30 | 30 | ok |
+| 08 | Metric - Obese | 97kg 180cm | 30 | 30 | ok |
+| 09 | Metric - Extremely Obese | 93kg 152cm | 40 | 40 | ok |
+| 10 | Metric - Extremely Obese | 97kg 154cm | 40 | 40 | ok |
+| 11 | Imperial - Underweight | 45kg 157cm | 18 | 18 | ok |
+| 12 | Imperial - Underweight | 68kg 193cm | 18 | 18 | ok |
+| 13 | Imperial - Healthy | 45kg 152cm | 19 | 19 | ok |
+| 14 | Imperial - Healthy | 90kg 193cm | 24 | 24 | ok |
+| 15 | Imperial - Overweight | 59kg 152cm | 25 | 25 | ok |
+| 16 | Imperial - Overweight | 97kg 193cm | 26 | 26 | ok |
+| 17 | Imperial - Obese | 70kg 152cm | 30 | 30 | ok |
+| 18 | Imperial - Obese | 97kg 180cm | 30 | 30 | ok |
+| 19 | Imperial - Extremely Obese | 93kg 152cm | 40 | 40 | ok |
+| 20 | Imperial - Extremely Obese | 97kg 154cm | 40 | 40 | ok |
+| 21 | Imperial - Overweight | 97kg 193cm | 26 | 26 | ok |
+| 22 | Imperial - Obese | 70kg 152cm | 30 | 30 | ok |
+| 23 | Imperial - Obese | 97kg 180cm | 30 | 30 | ok |
+| 24 | Imperial - Extremely Obese | 93kg 152cm | 40 | 40 | ok |
+| 25 | Imperial - Extremely Obese | 97kg 154cm | 40 | 40 | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
