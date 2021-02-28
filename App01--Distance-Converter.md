@@ -45,29 +45,29 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | |
+| 04 | Feet to Miles | feet = 10560 | 2.0 |  2.0| |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34  | |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69 | |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28 | |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56 | |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | No error | The program just closes with an error |
+| 02 | Invalid unit | choice = 55 | Error Message | “Error does not exist” | Continues to run but with no second option |
+| 03 | Invalid number | choice = "miles" | Error Message | No error | Continues with no option |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. For entering invalid texts need to have an error message and a chance to redo that section without having the program close and having to repeat the process
+2. For choosing options need to make it a loop and if anything other than the 3 choices it will show an error and give another opportunity
+3. The whole program needs to have the option to go back to the start or choose another option after using one of the apps
+4. The program needs to have the user choose to quit rather than just close after one conversion 
+5. For invalid option, the errors need to stop the program from continuing until the correct units have been entered
