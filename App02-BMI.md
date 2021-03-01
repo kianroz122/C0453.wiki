@@ -43,10 +43,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App02Screenshot.jpg)    
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -56,18 +52,18 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Metric - Underweight | 45kg 157cm | 18 | | |
-| 02 | Metric - Underweight | 68kg 193cm | 18 | | |
-| 03 | Metric - Healthy | 45kg 152cm | 19 | | |
-| 04 | Metric - Healthy | 90kg 193cm | 24 |  | |
-| 05 | Metric - Overweight | 59kg 152cm | 25 |  | |
-| 06 | Metric - Overweight | 97kg 193cm | 29 |  | |
-| 07 | Metric - Obese | 70kg 152cm | 30 |  |  |
-| 08 | Metric - Obese | 97kg 180cm | 34 |  |  |
-| 09 | Metric - Obese level 2 | 93kg 152cm | 35 |  | |
-| 10 | Metric - Obese level 2 | 97kg 154cm | 39 |  |  |
-| 11 | Metric - Obese level 3 | 93kg 152cm | 40 |  |  |
-| 12 | Metric - Obese level 3 | 97kg 154cm | 42 |  |  |
+| 01 | Metric - Underweight | 45kg 157cm | 18 | 18 | |
+| 02 | Metric - Underweight | 68kg 193cm | 18 | 18 | |
+| 03 | Metric - Healthy | 45kg 152cm | 19 | 19 | |
+| 04 | Metric - Healthy | 90kg 193cm | 24 | 24 | |
+| 05 | Metric - Overweight | 59kg 152cm | 25 | 25 | |
+| 06 | Metric - Overweight | 97kg 193cm | 29 | 29 | |
+| 07 | Metric - Obese | 70kg 152cm | 30 | 30 |  |
+| 08 | Metric - Obese | 97kg 180cm | 34 | 34 |  |
+| 09 | Metric - Obese level 2 | 93kg 152cm | 35 | 36 | |
+| 10 | Metric - Obese level 2 | 97kg 154cm | 39 | 39 |  |
+| 11 | Metric - Obese level 3 | 93kg 152cm | 40 | 40 |  |
+| 12 | Metric - Obese level 3 | 97kg 154cm | 42 | 42 |  |
 | 13 | Imperial - Underweight | 100lbs 62inch | 18 | 18 | |
 | 14 | Imperial - Underweight | 150lbs 76inch | 18 | 18 | |
 | 15 | Imperial - Healthy | 100lbs 60inch | 19 | 19 | |
@@ -85,5 +81,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 1. So the user can input stones metres and feet rather than inches centimetres and lbs
 2. A loop so the user can rerun the program by choice
 3. An opportunity for the user to close the program or rerun by choice
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+4. Needs Web Front End
