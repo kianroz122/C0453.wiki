@@ -56,30 +56,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Metric - Underweight | 45kg 157cm | 18 | 18 | ok |
-| 02 | Metric - Underweight | 68kg 193cm | 18 | 18 | ok |
-| 03 | Metric - Healthy | 45kg 152cm | 19 | 19 | ok |
-| 04 | Metric - Healthy | 90kg 193cm | 24 | 24 | ok |
-| 05 | Metric - Overweight | 59kg 152cm | 25 | 25 | ok |
-| 06 | Metric - Overweight | 97kg 193cm | 29 | 26 | ok |
-| 07 | Metric - Obese | 70kg 152cm | 30 | 30 | ok |
-| 08 | Metric - Obese | 97kg 180cm | 34 | 30 | ok |
-| 09 | Metric - Obese level 2 | 93kg 152cm | 35 | 40 | ok |
-| 10 | Metric - Obese level 2 | 97kg 154cm | 39 | 40 | ok |
-| 11 | Metric - Obese level 3 | 93kg 152cm | 40 | 40 | ok |
-| 12 | Metric - Obese level 3 | 97kg 154cm | 42 | 40 | ok |
-| 13 | Imperial - Underweight | 100lbs 62inch | 18 | 18 | ok |
-| 14 | Imperial - Underweight | 150lbs 76inch | 18 | 18 | ok |
-| 15 | Imperial - Healthy | 100lbs 60inch | 19 | 19 | ok |
-| 16 | Imperial - Healthy | 200lbs 76inch | 24 | 24 | ok |
-| 17 | Imperial - Overweight | 130lbs 60inch | 25 | 25 | ok |
-| 18 | Imperial - Overweight | 215lbs 72inch | 29 | 26 | ok |
-| 19 | Imperial - Obese | 215lbs 71inch | 30 | 30 | ok |
-| 20 | Imperial - Obese | 175lbs 60inch | 34 | 30 | ok |
-| 21 | Imperial - Obese level 2 | 215lbs 65inch | 35 | 40 | ok |
-| 22 | Imperial - Obese level 2 | 200lbs 60inch | 39 | 40 | ok |
-| 23 | Imperial - Obese level 3 | 215lbs 61inch | 40 | 40 | ok |
-| 24 | Imperial - Obese level 3 | 215lbs 60inch | 42 | 40 | ok |
+| 01 | Metric - Underweight | 45kg 157cm | 18 | | |
+| 02 | Metric - Underweight | 68kg 193cm | 18 | | |
+| 03 | Metric - Healthy | 45kg 152cm | 19 | | |
+| 04 | Metric - Healthy | 90kg 193cm | 24 |  | |
+| 05 | Metric - Overweight | 59kg 152cm | 25 |  | |
+| 06 | Metric - Overweight | 97kg 193cm | 29 |  | |
+| 07 | Metric - Obese | 70kg 152cm | 30 |  |  |
+| 08 | Metric - Obese | 97kg 180cm | 34 |  |  |
+| 09 | Metric - Obese level 2 | 93kg 152cm | 35 |  | |
+| 10 | Metric - Obese level 2 | 97kg 154cm | 39 |  |  |
+| 11 | Metric - Obese level 3 | 93kg 152cm | 40 |  |  |
+| 12 | Metric - Obese level 3 | 97kg 154cm | 42 |  |  |
+| 13 | Imperial - Underweight | 100lbs 62inch | 18 | 18 | |
+| 14 | Imperial - Underweight | 150lbs 76inch | 18 | 18 | |
+| 15 | Imperial - Healthy | 100lbs 60inch | 19 | 19 | |
+| 16 | Imperial - Healthy | 200lbs 76inch | 24 | 24 | |
+| 17 | Imperial - Overweight | 130lbs 60inch | 25 | 25 | |
+| 18 | Imperial - Overweight | 215lbs 72inch | 29 | 29 | |
+| 19 | Imperial - Obese | 215lbs 71inch | 30 | 30 | |
+| 20 | Imperial - Obese | 175lbs 60inch | 34 | 34 | |
+| 21 | Imperial - Obese level 2 | 215lbs 65inch | 35 | 35 | |
+| 22 | Imperial - Obese level 2 | 200lbs 60inch | 39 | 39 | |
+| 23 | Imperial - Obese level 3 | 215lbs 61inch | 40 | 40 | |
+| 24 | Imperial - Obese level 3 | 215lbs 60inch | 42 | 42 | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. So the user can input stones metres and feet rather than inches centimetres and lbs
