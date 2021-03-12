@@ -24,7 +24,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram (16 Marks)
 ![Class Diagram](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_ClassDiagram.jpg)
 ## Testing
-### Example Screen Shots (36 Marks)
+### Example ScreenShots (36 Marks)
 ![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen1.JPG)
 ![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen2.JPG)  
 ![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen3.JPG)  
@@ -36,8 +36,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Unit Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_UnitTesting.JPG)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Select an individual student to input marks
+2. Select an individual student to output marks
+3. Show the name of the student with the highest mark
+4. Show the name of the student with the lowest mark
+5. Have a web UI
