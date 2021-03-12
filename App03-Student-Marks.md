@@ -20,14 +20,20 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-*to be inserted by the student*
+![Case Diagram](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_CaseDiagram.jpg)
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+![Class Diagram](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_ClassDiagram.jpg)
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen1.JPG)
+![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen2.JPG)  
+![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen3.JPG)  
+![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen4.JPG)  
+![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen5.JPG)  
+![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen6.JPG)  
+![Grade Calculator](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_Screen7.JPG)      
 ### Results of Unit Testing (44 Marks)
-*Unit testing screen shot to be inserted by the student*
+![Unit Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App03_UnitTesting.JPG)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
