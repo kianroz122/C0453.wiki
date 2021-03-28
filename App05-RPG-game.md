@@ -1,40 +1,53 @@
-# App04: Social Network - Inheritance
-## Description
-This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to Facebook is purely coincidental!).  This App is based on the BlueJ book chapter 8 in version 5, there is no video of that chapter.  In BlueJ version 6 it is discussed in chapters 10 and 11.  
+# Introduction
+This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
 
-[There is a video to guide you through the code refactoring.](https://youtu.be/5zQTaEsYHoE)     
-Please read the BlueJ book for a deeper understanding of the concepts covered.
-## Web Only Version
-If you wish to create a Web version of this app using ASP.NET Core then YOU MUST WATCH      
-[Video: Implement App04 with Inheritance and ASP.NET MVC with EF Core](https://youtu.be/FfzFPZVCY8E) and  a second video in Week 8 Pre-Lesson Videos.
+The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.
 
-You can if you wish create a web only version (NO CONSOLE APP) which would also count as your extension of the requirements worth around 15% of the marks.  The **Post**, **PhotoPost** and  **MessagePost** classes would form the **Model**, the **Controllers** and **Views** would form the NetworkApp and the **NewsPost** classes. 
+[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)     
 
-You must add any images to an **images** folder (the hmtl naming convention folder names start with lower case letters) inside of the wwwroot folder.  There is no need to add code for users to upload image files.  Although that is an extension that would be needed for a full featured application.
-## Features
-The user can:-
-1. Add a message Post to the list of posts.
-2. Add a photo or image Post to the list of posts.
-3. Display all the posts with their comments and likes
-4. Display all the posts for a date/time period
-5. Display all the posts of a particular author
-6. Remove a particular post.
-7. Add comments to a particular post.
-8. Like and unlike a particular post.
-## Design
-### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
-### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
-## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-### Black Box Testing
-*NONE*
-## Evaluation (20 Marks)
+Come back from Easter with a selected game outline.   You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this [ App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) 
+   
+![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
+# General Requirements (16 Marks) 
+*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
+
+The game must contain the following general features
+1. The player can move a character around the screen to accomplish some objective.
+2. Other moving objects/characters will try to stop the player accomplishing their objective.
+2. As the player proceeds their score can be increased by certain acts.
+3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
+4. There should be graphical setting or background for the game.
+5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
+6. Two extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
+
+#  Extra Features
+By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
+1. Player or other Sprite moves in all directions.
+2. Sprites with a single animation
+3. Sprites with one animation for each of 4 directions.
+4. Sprites with unlimited animations.
+5. Firing projectiles or spawning enemies.
+6. Spawning animated enemies.     
+
+PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
+The majority of the marks > 70% are for a simple working game.
+# Game Use Case Diagram (16 Marks)
+*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+# Game Class Diagram
+## Initial Software Design (20 Marks)
+*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+## Final Software Design (20 Marks)
+*This must be reverse engineered after coding is completed*
+# Game Testing
+## Screen Shots (16 Marks)
+*At least 4 screen shots Game start, middle and ending (win and lose)*
+## Game Walkthrough (46 Marks awarded in Testing)
+*A live demonstration or video of winning the game*
+*An live demonstration or video example of loosing the game*
+# Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+5. Improvement, Extension or limitatio
