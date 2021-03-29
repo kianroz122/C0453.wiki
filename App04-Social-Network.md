@@ -26,9 +26,17 @@ The user can:-
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Class%20Diagram.JPG)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen1.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen2.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen3.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen4.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen5.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen6.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen7.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen8.JPG)
+![Testing](https://github.com/kianroz122/C0453/blob/master/ConsoleAppProject/Images/App04_Screen9.JPG)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
