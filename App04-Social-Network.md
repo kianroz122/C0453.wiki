@@ -41,8 +41,8 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Web ui
+2. Private messaging
+3. Friends
+4. Seeing each post individually
+5. only specific users can remove specific posts
